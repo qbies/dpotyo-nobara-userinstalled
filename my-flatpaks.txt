@@ -1,0 +1,15 @@
+com.adobe.Reader
+com.github.Matoking.protontricks
+com.spotify.Client
+com.steamgriddb.steam-rom-manager
+com.warlordsoftwares.youtube-downloader-4ktube
+io.github.pwr_solaar.solaar
+md.obsidian.Obsidian
+me.kozec.syncthingtk
+org.angryip.ipscan
+org.gnome.Calculator
+org.gnome.World.Citations
+org.kde.okular
+org.telegram.desktop
+page.kramo.Cartridges
+social.whalebird.WhalebirdDesktop
